@@ -148,6 +148,22 @@ gh repo create eyereasoner/eyelight \
 GH_BROWSER=/bin/echo BROWSER=/bin/echo gh auth login --web
 https://github.com/login/device
 gh auth status
+
+
+# 1. Start from main and create a temporary branch at the same commit
+git checkout main
+git pull origin main
+git checkout -b temp-cache-refresh
+git push -u origin temp-cache-refresh
+
+# 2. Switch GitHub's default branch to the temporary branch, then back to main
+gh repo edit eyereasoner/eyemind --default-branch temp-cache-refresh
+gh repo edit eyereasoner/eyemind --default-branch main
+
+# 3. Return to main locally and delete the temporary branch on GitHub and locally
+git checkout main
+git push origin --delete temp-cache-refresh
+git branch -D temp-cache-refresh
  
  
 -- http://ndpsoftware.com/git-cheatsheet.html
