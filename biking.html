@@ -24,14 +24,6 @@
           <p class="eyebrow">Activities · Biking</p>
           <h1>Biking</h1>
           <p class="intro">Distances by year and bike. Only total distances are available before 2009.</p>
-          <p class="intro">
-            Equivalent to <strong id="earth-trips">7.10</strong> times around the world
-            and <strong id="moon-progress">74.0%</strong> of the way to the Moon,
-            with <strong id="moon-remaining">99843 km</strong> to go.
-            <br />
-            <small>Based on <a href="https://www.nasa.gov/space-science-and-astrobiology-at-ames/interesting-fact-of-the-month-current/interesting-fact-of-the-month-2020/">40075 km around Earth</a>
-              and <a href="https://cneos.jpl.nasa.gov/glossary/LD.html">384400 km to the Moon</a>.</small>
-          </p>
         </div>
       </section>
 
@@ -304,6 +296,13 @@
             </tfoot>
           </table>
         </div>
+        <div class="prose">
+          <ul class="intro">
+            <li>🌍 <span id="earth-trips">7.10</span> times around the world</li>
+            <li>🌕 <span id="moon-progress">74.0%</span> of the way to the Moon</li>
+            <li><span id="moon-remaining">99843 km</span> to go</li>
+          </ul>
+        </div>
       </section>
 
       <footer class="footer">
@@ -313,7 +312,9 @@
     </main>
     <script>
       const totalDistance = Number(document.getElementById("total-distance").textContent);
+      // https://www.nasa.gov/space-science-and-astrobiology-at-ames/interesting-fact-of-the-month-current/interesting-fact-of-the-month-2020/
       const earthCircumference = 40075;
+      // https://cneos.jpl.nasa.gov/glossary/LD.html
       const lunarDistance = 384400;
       document.getElementById("earth-trips").textContent = (totalDistance / earthCircumference).toFixed(2);
       document.getElementById("moon-progress").textContent = (100 * totalDistance / lunarDistance).toFixed(1) + "%";
