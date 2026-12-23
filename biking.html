@@ -1,221 +1,83 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Biking - Jos De Roo</title>
-  <style>
-    :root {
-      --bg: #ffffff;
-      --fg: #1f2328;
-      --muted: #656d76;
-      --border: #d0d7de;
-      --surface: #f6f8fa;
-      --accent: #0969da;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #0d1117;
-        --fg: #e6edf3;
-        --muted: #8b949e;
-        --border: #30363d;
-        --surface: #161b22;
-        --accent: #58a6ff;
-      }
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: var(--bg);
-      color: var(--fg);
-      line-height: 1.6;
-    }
-    .wrap {
-      max-width: 780px;
-      margin: 0 auto;
-      padding: 2rem 1.25rem 4rem;
-    }
-    header nav {
-      display: flex;
-      gap: 1.25rem;
-      align-items: center;
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 1rem;
-      margin-bottom: 2rem;
-      font-size: 0.95rem;
-    }
-    header nav .brand {
-      font-weight: 700;
-      margin-right: auto;
-      color: var(--fg);
-      text-decoration: none;
-    }
-    header nav a {
-      color: var(--muted);
-      text-decoration: none;
-    }
-    header nav a:hover { color: var(--accent); }
-    .eyebrow {
-      font-size: 0.85rem;
-      color: var(--muted);
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      margin-bottom: 0.35rem;
-    }
-    h1 {
-      font-size: 2rem;
-      margin: 0 0 0.5rem;
-    }
-    .lead {
-      color: var(--muted);
-      margin: 0 0 2rem;
-    }
-    section {
-      margin-bottom: 2.5rem;
-    }
-    .section-head {
-      display: flex;
-      align-items: baseline;
-      gap: 0.6rem;
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 0.4rem;
-      margin-bottom: 1rem;
-    }
-    .section-num {
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 0.85rem;
-      color: var(--muted);
-    }
-    .section-head h2 {
-      font-size: 1.2rem;
-      margin: 0;
-    }
-    .section-meta {
-      margin-left: auto;
-      font-size: 0.85rem;
-      color: var(--muted);
-    }
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 0.95rem;
-    }
-    th, td {
-      padding: 0.55rem 0.65rem;
-      border-bottom: 1px solid var(--border);
-      text-align: left;
-    }
-    th {
-      font-weight: 600;
-      color: var(--muted);
-      font-size: 0.85rem;
-      text-transform: uppercase;
-      letter-spacing: 0.03em;
-    }
-    .num {
-      text-align: right;
-      font-variant-numeric: tabular-nums;
-    }
-    tr.total td {
-      font-weight: 700;
-      border-top: 2px solid var(--border);
-      border-bottom: none;
-    }
-    tr.divider td {
-      border-bottom: 2px solid var(--border);
-    }
-    .table-scroll {
-      overflow-x: auto;
-    }
-    footer {
-      margin-top: 3rem;
-      padding-top: 1rem;
-      border-top: 1px solid var(--border);
-      display: flex;
-      justify-content: space-between;
-      font-size: 0.85rem;
-      color: var(--muted);
-    }
-    footer a {
-      color: var(--muted);
-      text-decoration: none;
-      margin-left: 1rem;
-    }
-    footer a:hover { color: var(--accent); }
-  </style>
-</head>
-<body>
-  <div class="wrap">
-    <header>
-      <nav aria-label="Primary">
-        <a class="brand" href="index.html">jdr</a>
-        <a href="index.html">Home</a>
-        <a href="publications.html">Publications</a>
-        <a href="talks.html">Talks</a>
-        <a href="writing.html">Writing</a>
-      </nav>
-      <div class="eyebrow">Activities &middot; Biking</div>
-      <h1>Biking</h1>
-      <p class="lead">A compact overview of recorded biking distances.</p>
-    </header>
-
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Biking</title>
+    <meta name="description" content="Biking distances recorded by Jos De Roo." />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body id="top">
     <main>
-      <section aria-labelledby="log-heading">
+      <header class="topbar" aria-label="Site header">
+        <a class="brand" href="index.html" aria-label="Jos De Roo home">jdr</a>
+        <nav class="nav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="pub19.html">Publications</a>
+          <a href="talks.html">Talks</a>
+          <a href="a-world-becoming.html">Writing</a>
+        </nav>
+      </header>
+
+      <section class="hero page-hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Activities · Biking</p>
+          <h1>Biking</h1>
+          <p class="intro">A compact overview of recorded biking distances.</p>
+        </div>
+      </section>
+
+      <div class="rule" aria-hidden="true"></div>
+
+      <section class="section">
         <div class="section-head">
           <span class="section-num">01</span>
           <h2 id="log-heading">Log</h2>
           <span class="section-meta">Kilometres</span>
         </div>
 
-        <div class="table-scroll">
-          <table>
-            <thead>
-              <tr>
-                <th>Year / Route</th>
-                <th class="num">Trek</th>
-                <th class="num">Condor</th>
-                <th class="num">Lotus</th>
-                <th class="num">RM 2021</th>
-                <th class="num">RM 2025</th>
-                <th class="num">Total</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr><td>ichtegem</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">30720 km</td></tr>
-              <tr class="divider"><td>leuven</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">23040 km</td></tr>
-              <tr><td>2009</td><td class="num">3781 km</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">3781 km</td></tr>
-              <tr><td>2010</td><td class="num">9939 km</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">9939 km</td></tr>
-              <tr><td>2011</td><td class="num">10209 km</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">10209 km</td></tr>
-              <tr><td>2012</td><td class="num">11149 km</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">11149 km</td></tr>
-              <tr><td>2013</td><td class="num">11442 km</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">11442 km</td></tr>
-              <tr><td>2014</td><td class="num">11812 km</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">11812 km</td></tr>
-              <tr><td>2015</td><td class="num">6315 km</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">6315 km</td></tr>
-              <tr><td>2016</td><td class="num">4927 km</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">4927 km</td></tr>
-              <tr><td>2017</td><td class="num">4086 km</td><td class="num">10079 km</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">14165 km</td></tr>
-              <tr><td>2018</td><td class="num">&mdash;</td><td class="num">12368 km</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">12368 km</td></tr>
-              <tr><td>2019</td><td class="num">&mdash;</td><td class="num">11787 km</td><td class="num">1595 km</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">13382 km</td></tr>
-              <tr><td>2020</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">16845 km</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">16845 km</td></tr>
-              <tr><td>2021</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">11922 km</td><td class="num">8177 km</td><td class="num">&mdash;</td><td class="num">20099 km</td></tr>
-              <tr><td>2022</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">46 km</td><td class="num">12586 km</td><td class="num">&mdash;</td><td class="num">12632 km</td></tr>
-              <tr><td>2023</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">15037 km</td><td class="num">&mdash;</td><td class="num">15037 km</td></tr>
-              <tr><td>2024</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">17057 km</td><td class="num">&mdash;</td><td class="num">17057 km</td></tr>
-              <tr><td>2025</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">8187 km</td><td class="num">9048 km</td><td class="num">17235 km</td></tr>
-              <tr><td>2026 (to Dec 23)</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">3603 km</td><td class="num">11916 km</td><td class="num">15519 km</td></tr>
-              <tr class="total"><td>Total</td><td class="num">73660 km</td><td class="num">34234 km</td><td class="num">30408 km</td><td class="num">64647 km</td><td class="num">20964 km</td><td class="num">277673 km</td></tr>
-            </tbody>
-          </table>
-        </div>
+        <table>
+          <thead>
+            <tr>
+              <th>Year / Route</th>
+              <th class="num">Trek</th>
+              <th class="num">Condor</th>
+              <th class="num">Lotus</th>
+              <th class="num">RM 2021</th>
+              <th class="num">RM 2025</th>
+              <th class="num">Total</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>ichtegem</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">30720 km</td></tr>
+            <tr><td>leuven</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">23040 km</td></tr>
+            <tr><td>2009</td><td class="num">3781 km</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">3781 km</td></tr>
+            <tr><td>2010</td><td class="num">9939 km</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">9939 km</td></tr>
+            <tr><td>2011</td><td class="num">10209 km</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">10209 km</td></tr>
+            <tr><td>2012</td><td class="num">11149 km</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">11149 km</td></tr>
+            <tr><td>2013</td><td class="num">11442 km</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">11442 km</td></tr>
+            <tr><td>2014</td><td class="num">11812 km</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">11812 km</td></tr>
+            <tr><td>2015</td><td class="num">6315 km</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">6315 km</td></tr>
+            <tr><td>2016</td><td class="num">4927 km</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">4927 km</td></tr>
+            <tr><td>2017</td><td class="num">4086 km</td><td class="num">10079 km</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">14165 km</td></tr>
+            <tr><td>2018</td><td class="num">&mdash;</td><td class="num">12368 km</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">12368 km</td></tr>
+            <tr><td>2019</td><td class="num">&mdash;</td><td class="num">11787 km</td><td class="num">1595 km</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">13382 km</td></tr>
+            <tr><td>2020</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">16845 km</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">16845 km</td></tr>
+            <tr><td>2021</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">11922 km</td><td class="num">8177 km</td><td class="num">&mdash;</td><td class="num">20099 km</td></tr>
+            <tr><td>2022</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">46 km</td><td class="num">12586 km</td><td class="num">&mdash;</td><td class="num">12632 km</td></tr>
+            <tr><td>2023</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">15037 km</td><td class="num">&mdash;</td><td class="num">15037 km</td></tr>
+            <tr><td>2024</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">17057 km</td><td class="num">&mdash;</td><td class="num">17057 km</td></tr>
+            <tr><td>2025</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">8187 km</td><td class="num">9048 km</td><td class="num">17235 km</td></tr>
+            <tr><td>2026 (to Dec 23)</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">3603 km</td><td class="num">11916 km</td><td class="num">15519 km</td></tr>
+            <tr class="total"><td>Total</td><td class="num">73660 km</td><td class="num">34234 km</td><td class="num">30408 km</td><td class="num">64647 km</td><td class="num">20964 km</td><td class="num">277673 km</td></tr>
+          </tbody>
+        </table>
       </section>
-    </main>
 
-    <footer>
-      <span>&copy; Jos De Roo</span>
-      <span>
-        <a href="index.html">Home</a>
-        <a href="#">&uarr;</a>
-      </span>
-    </footer>
-  </div>
-</body>
+      <footer class="footer">
+        <span>© Jos De Roo</span>
+        <a href="index.html">Home ↑</a>
+      </footer>
+    </main>
+  </body>
 </html>
