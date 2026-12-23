@@ -741,28 +741,43 @@ main {
 
 /* Biking page */
 
-.biking-log {
-  max-width: 42rem;
+.biking-section {
+  grid-template-columns: minmax(0, 1fr);
 }
 
-.distance-table td:first-child,
-.distance-table th:first-child {
+.biking-section .section-heading {
+  position: static;
+}
+
+.biking-log {
+  overflow-x: auto;
+}
+
+.distance-table th,
+.distance-table td {
+  padding: 0.55rem 0.65rem;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.distance-table th[scope="row"] {
   color: var(--ink);
   font-family: "Instrument Serif", Georgia, serif;
   font-size: clamp(1rem, 1.45vw, 1.16rem);
   font-weight: 400;
   letter-spacing: -0.02em;
+  text-transform: none;
 }
 
 .distance-table .distance {
   text-align: right;
   font-variant-numeric: tabular-nums;
-  white-space: nowrap;
 }
 
-.distance-table tfoot th,
+.distance-table tfoot th[scope="row"],
 .distance-table tfoot td {
   border-top: 1px solid var(--rule);
+  border-bottom: 0;
   color: var(--accent);
   font-weight: 600;
 }
